@@ -1,0 +1,503 @@
+/* =========================================
+   GLOW BEAUTY - ANIMATED FOOTER
+========================================= */
+
+.main-footer {
+    position: relative;
+    overflow: hidden;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #9c1650,
+            #e91e63,
+            #ff69b4
+        );
+
+    padding: 0;
+
+    margin-top: 0;
+}
+
+
+/* =========================================
+   FLOATING BACKGROUND CIRCLES
+========================================= */
+
+.main-footer::before {
+    content: "";
+
+    position: absolute;
+
+    width: 330px;
+    height: 330px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.16),
+            transparent 70%
+        );
+
+    left: -140px;
+    top: -150px;
+
+    pointer-events: none;
+
+    animation:
+        footerFloatOne
+        8s
+        ease-in-out
+        infinite;
+}
+
+
+.main-footer::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.12),
+            transparent 70%
+        );
+
+    right: -120px;
+    bottom: -140px;
+
+    pointer-events: none;
+
+    animation:
+        footerFloatTwo
+        10s
+        ease-in-out
+        infinite;
+}
+
+
+/* =========================================
+   FOOTER CONTAINER
+========================================= */
+
+.footer-container {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding:
+        70px 35px 45px;
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr 1.5fr;
+
+    gap: 45px;
+}
+
+
+/* =========================================
+   FOOTER CONTENT
+========================================= */
+
+.footer-box {
+    position: relative;
+
+    z-index: 3;
+
+    opacity: 0;
+
+    transform:
+        translateY(70px);
+
+    animation:
+        footerBoxEnter
+        1s
+        cubic-bezier(
+            0.2,
+            0.8,
+            0.2,
+            1
+        )
+        forwards;
+}
+
+
+/* =========================================
+   ONE BY ONE ANIMATION
+========================================= */
+
+.footer-box:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.footer-box:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.footer-box:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.footer-box:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+
+/* =========================================
+   FOOTER MAIN HEADING
+========================================= */
+
+.footer-box h3 {
+    margin:
+        0 0 15px;
+
+    color: white;
+
+    font-size: 28px;
+
+    font-weight: 900;
+
+    animation:
+        footerGlow
+        3s
+        ease-in-out
+        infinite;
+}
+
+
+/* =========================================
+   FOOTER SUB HEADING
+========================================= */
+
+.footer-box h4 {
+    position: relative;
+
+    margin:
+        0 0 20px;
+
+    color: white;
+
+    font-size: 19px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   HEADING UNDERLINE
+========================================= */
+
+.footer-box h4::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 35px;
+    height: 3px;
+
+    border-radius: 10px;
+
+    background: white;
+
+    transition:
+        width 0.4s ease;
+}
+
+
+.footer-box:hover h4::after {
+    width: 70px;
+}
+
+
+/* =========================================
+   PARAGRAPH
+========================================= */
+
+.footer-box p {
+    margin:
+        7px 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.9
+        );
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.footer-box a {
+    display: inline-block;
+
+    position: relative;
+
+    margin:
+        6px 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.9
+        );
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.footer-box a:hover {
+    color: white;
+
+    transform:
+        translateX(8px);
+
+    text-decoration: none;
+}
+
+
+/* =========================================
+   BOTTOM FOOTER
+========================================= */
+
+.footer-bottom {
+    position: relative;
+
+    z-index: 3;
+
+    text-align: center;
+
+    padding:
+        20px;
+
+    border-top:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.2
+        );
+
+    opacity: 0;
+
+    animation:
+        footerBottomEnter
+        1s
+        ease
+        0.8s
+        forwards;
+}
+
+
+.footer-bottom p {
+    margin: 0;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.9
+        );
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ANIMATION: FOOTER BOX
+========================================= */
+
+@keyframes footerBoxEnter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(70px)
+            scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================
+   ANIMATION: BOTTOM
+========================================= */
+
+@keyframes footerBottomEnter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================
+   ANIMATION: LEFT CIRCLE
+========================================= */
+
+@keyframes footerFloatOne {
+
+    0%,
+    100% {
+        transform:
+            translate(0, 0)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            translate(60px, 40px)
+            scale(1.18);
+    }
+}
+
+
+/* =========================================
+   ANIMATION: RIGHT CIRCLE
+========================================= */
+
+@keyframes footerFloatTwo {
+
+    0%,
+    100% {
+        transform:
+            translate(0, 0)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            translate(-50px, -40px)
+            scale(1.15);
+    }
+}
+
+
+/* =========================================
+   GLOW EFFECT
+========================================= */
+
+@keyframes footerGlow {
+
+    0%,
+    100% {
+        text-shadow:
+            0 0 0
+            rgba(255, 255, 255, 0);
+    }
+
+    50% {
+        text-shadow:
+            0 0 20px
+            rgba(255, 255, 255, 0.45);
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 35px;
+
+        padding:
+            60px 25px 40px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding:
+            50px 25px 35px;
+    }
+
+    .footer-box {
+        text-align: center;
+    }
+
+    .footer-box h4::after {
+        left: 50%;
+
+        transform:
+            translateX(-50%);
+    }
+
+    .footer-box:hover h4::after {
+        width: 60px;
+    }
+
+    .footer-box a:hover {
+        transform:
+            translateY(-3px);
+    }
+}

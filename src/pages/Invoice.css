@@ -1,0 +1,655 @@
+/* =====================================================
+   GLOW BEAUTY - PREMIUM INVOICE
+===================================================== */
+
+.invoice-page {
+    min-height: 100vh;
+    padding: 35px 20px 70px;
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(255, 182, 210, 0.25),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(255, 210, 228, 0.3),
+            transparent 30%
+        ),
+        #fff8fb;
+}
+
+
+/* =====================================================
+   TOP BAR
+===================================================== */
+
+.invoice-topbar {
+    max-width: 1050px;
+    margin: 0 auto 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.invoice-topbar button {
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.invoice-back {
+    background: white;
+    color: #c2185b;
+    border: 1px solid #f3c3d6 !important;
+}
+
+.invoice-print {
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #ec407a,
+        #c2185b
+    );
+    box-shadow:
+        0 8px 20px rgba(194, 24, 91, 0.2);
+}
+
+.invoice-topbar button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.invoice-card {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 48px;
+    box-shadow:
+        0 20px 60px rgba(194, 24, 91, 0.12);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.invoice-main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.brand-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    background: linear-gradient(
+        135deg,
+        #fce4ec,
+        #f8bbd0
+    );
+    color: #c2185b;
+}
+
+.brand-section h1 {
+    margin: 0;
+    color: #c2185b;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.brand-section p {
+    margin: 4px 0 0;
+    color: #999;
+    font-size: 13px;
+}
+
+.invoice-heading {
+    text-align: right;
+}
+
+.invoice-heading span {
+    display: block;
+    color: #c2185b;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.invoice-heading h2 {
+    margin: 5px 0;
+    color: #333;
+    font-size: 27px;
+}
+
+.invoice-heading p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   PINK LINE
+===================================================== */
+
+.invoice-pink-line {
+    height: 3px;
+    margin: 30px 0;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        #f8bbd0,
+        #e91e63,
+        #f8bbd0
+    );
+}
+
+
+/* =====================================================
+   DETAILS
+===================================================== */
+
+.invoice-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.invoice-detail-card {
+    padding: 24px;
+    border-radius: 18px;
+    background: #fff8fb;
+    border: 1px solid #f8dce7;
+}
+
+.detail-label {
+    display: block;
+    color: #c2185b;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.invoice-detail-card h3 {
+    margin: 0 0 9px;
+    color: #333;
+    font-size: 19px;
+}
+
+.invoice-detail-card p {
+    margin: 5px 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.order-detail {
+    background: white;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f5e4eb;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span {
+    color: #888;
+    font-size: 13px;
+}
+
+.detail-row strong {
+    color: #444;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #fde7ef;
+    color: #c2185b !important;
+    font-size: 11px !important;
+    text-transform: capitalize;
+}
+
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+}
+
+.section-title span {
+    font-size: 21px;
+}
+
+.section-title h3 {
+    margin: 0;
+    color: #333;
+    font-size: 20px;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.invoice-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #f3dce6;
+    border-radius: 16px;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 680px;
+}
+
+.invoice-table thead {
+    background: #fff1f6;
+}
+
+.invoice-table th {
+    padding: 15px 18px;
+    text-align: left;
+    color: #c2185b;
+    font-size: 11px;
+    letter-spacing: 0.8px;
+    font-weight: 800;
+}
+
+.invoice-table td {
+    padding: 17px 18px;
+    color: #666;
+    font-size: 13px;
+    border-top: 1px solid #f6e5ec;
+}
+
+.invoice-table tbody tr:hover {
+    background: #fffafc;
+}
+
+
+/* =====================================================
+   PRODUCT NAME
+===================================================== */
+
+.invoice-product-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-mini-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #fde7ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.invoice-product-name strong {
+    display: block;
+    color: #444;
+}
+
+.invoice-product-name small {
+    display: block;
+    color: #aaa;
+    margin-top: 3px;
+}
+
+
+/* =====================================================
+   NO PRODUCTS
+===================================================== */
+
+.invoice-no-products {
+    padding: 35px;
+    text-align: center;
+    border: 1px dashed #f0c9d9;
+    border-radius: 16px;
+    background: #fffafd;
+}
+
+.invoice-no-products div {
+    font-size: 35px;
+}
+
+.invoice-no-products p {
+    color: #999;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   BOTTOM
+===================================================== */
+
+.invoice-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.thank-you {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.thank-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fde7ef;
+    font-size: 19px;
+}
+
+.thank-you h3 {
+    margin: 0 0 5px;
+    color: #c2185b;
+    font-size: 16px;
+}
+
+.thank-you p {
+    margin: 0;
+    color: #999;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   TOTALS
+===================================================== */
+
+.totals-box {
+    width: 330px;
+    padding: 22px;
+    border-radius: 18px;
+    background: #fff7fa;
+    border: 1px solid #f5d5e1;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    color: #777;
+    font-size: 13px;
+}
+
+.total-row strong {
+    color: #444;
+}
+
+.discount-row {
+    color: #c2185b;
+}
+
+.discount-row strong {
+    color: #c2185b;
+}
+
+.total-divider {
+    height: 1px;
+    background: #edceda;
+    margin: 12px 0;
+}
+
+.grand-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grand-total span {
+    color: #333;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.grand-total strong {
+    color: #c2185b;
+    font-size: 23px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.invoice-footer {
+    text-align: center;
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid #f3dce6;
+}
+
+.footer-heart {
+    color: #e91e63;
+    font-size: 28px;
+}
+
+.invoice-footer p {
+    margin: 6px 0;
+    color: #888;
+    font-size: 13px;
+}
+
+.invoice-footer p strong {
+    color: #c2185b;
+}
+
+.invoice-footer span {
+    color: #bbb;
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.invoice-loading {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff8fb;
+}
+
+.invoice-loader {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 4px solid #f8dce7;
+    border-top-color: #c2185b;
+    animation: invoiceRotate 0.8s linear infinite;
+    margin-bottom: 18px;
+}
+
+.invoice-loading h3 {
+    margin: 0;
+    color: #c2185b;
+}
+
+.invoice-loading p {
+    color: #999;
+}
+
+@keyframes invoiceRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.invoice-error {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.invoice-error-icon {
+    font-size: 65px;
+}
+
+.invoice-error h2 {
+    color: #c2185b;
+}
+
+.invoice-error p {
+    color: #888;
+}
+
+.invoice-error button {
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    background: #c2185b;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 750px) {
+
+    .invoice-page {
+        padding: 20px 10px 50px;
+    }
+
+    .invoice-topbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .invoice-topbar button {
+        width: 100%;
+    }
+
+    .invoice-card {
+        padding: 25px 18px;
+        border-radius: 18px;
+    }
+
+    .invoice-main-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .invoice-heading {
+        text-align: left;
+    }
+
+    .invoice-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .invoice-bottom {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .totals-box {
+        width: auto;
+    }
+
+}
+
+
+/* =====================================================
+   PRINT
+===================================================== */
+
+@media print {
+
+    body {
+        background: white !important;
+    }
+
+    .invoice-page {
+        padding: 0;
+        background: white;
+    }
+
+    .invoice-topbar {
+        display: none !important;
+    }
+
+    .invoice-card {
+        max-width: none;
+        padding: 25px;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .invoice-table-wrapper {
+        overflow: visible;
+    }
+
+}

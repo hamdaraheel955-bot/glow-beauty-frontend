@@ -1,0 +1,1180 @@
+/* =========================================================
+   GLOW BEAUTY - HOME PAGE
+   Complete Responsive CSS
+   Desktop + Tablet + Mobile
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+.home-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+
+    overflow-x: hidden;
+
+    background: #fff8fb;
+    color: #4d2635;
+}
+
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.hero-section {
+    width: 100%;
+    min-height: 520px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 70px 30px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 12% 25%,
+            rgba(255, 182, 205, 0.38),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 88% 20%,
+            rgba(244, 200, 220, 0.45),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #fff8fa,
+            #fdebf3
+        );
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+    width: min(850px, 100%);
+
+    position: relative;
+    z-index: 10;
+
+    text-align: center;
+
+    animation: heroEnter 1s ease forwards;
+}
+
+.hero-content h1 {
+    margin: 0 0 20px;
+
+    color: #a83f68;
+
+    font-size: clamp(32px, 5vw, 58px);
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -1px;
+}
+
+.hero-content p {
+    width: min(700px, 100%);
+
+    margin: 0 auto 30px;
+
+    color: #765565;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   SHOP BUTTON
+========================================================= */
+
+.shop-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 155px;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #b6426c,
+        #d65f88
+    );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 8px 22px rgba(182, 66, 108, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.shop-btn:hover {
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 13px 30px rgba(182, 66, 108, 0.35);
+}
+
+
+/* =========================================================
+   HERO ENTRY ANIMATION
+========================================================= */
+
+@keyframes heroEnter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(35px)
+            scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================================
+   FLOATING PRODUCTS
+========================================================= */
+
+.floating-products {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+    overflow: hidden;
+}
+
+.floating-product {
+    position: absolute;
+
+    width: 105px;
+    height: 105px;
+
+    padding: 6px;
+
+    object-fit: cover;
+
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    box-shadow:
+        0 12px 30px rgba(111, 54, 76, 0.16);
+
+    opacity: 0.78;
+
+    will-change: transform;
+
+    animation-name: beautyFloat;
+
+    animation-timing-function: ease-in-out;
+
+    animation-iteration-count: infinite;
+
+    animation-direction: alternate;
+}
+
+
+/* =========================================================
+   FLOATING PRODUCT POSITIONS
+========================================================= */
+
+.floating-product.lipstick {
+    left: 5%;
+    top: 18%;
+
+    animation-duration: 4.8s;
+    animation-delay: 0s;
+}
+
+.floating-product.mascara {
+    right: 6%;
+    top: 14%;
+
+    animation-duration: 5.5s;
+    animation-delay: 0.8s;
+}
+
+.floating-product.blush {
+    left: 8%;
+    bottom: 12%;
+
+    animation-duration: 5s;
+    animation-delay: 1.4s;
+}
+
+.floating-product.foundation {
+    right: 8%;
+    bottom: 10%;
+
+    animation-duration: 5.8s;
+    animation-delay: 0.4s;
+}
+
+
+/* =========================================================
+   FLOATING ANIMATION
+========================================================= */
+
+@keyframes beautyFloat {
+
+    0% {
+        transform:
+            translateY(18px)
+            rotate(-4deg);
+    }
+
+    50% {
+        transform:
+            translateY(-22px)
+            rotate(4deg);
+    }
+
+    100% {
+        transform:
+            translateY(18px)
+            rotate(-4deg);
+    }
+}
+
+
+/* =========================================================
+   COMMON SECTION
+========================================================= */
+
+.featured-section,
+.trends-section,
+.why-section,
+.contact-section {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 75px 30px;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.featured-section h2,
+.trends-section h2,
+.why-section h2,
+.contact-section h2 {
+    margin: 0 0 35px;
+
+    text-align: center;
+
+    color: #a83f68;
+
+    font-size: clamp(26px, 4vw, 38px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+
+/* =========================================================
+   FEATURED GRID
+========================================================= */
+
+.featured-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+/* =========================================================
+   FEATURED CARD
+========================================================= */
+
+.featured-card {
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border:
+        1px solid #f5dfe7;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(111, 54, 76, 0.10);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 17px 35px rgba(111, 54, 76, 0.16);
+}
+
+
+/* =========================================================
+   FEATURED IMAGE
+========================================================= */
+
+.featured-card img {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease;
+}
+
+.featured-card:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.card-content {
+    padding: 20px;
+
+    text-align: center;
+}
+
+.card-content h3 {
+    margin: 0 0 10px;
+
+    color: #a83f68;
+
+    font-size: 18px;
+
+    font-weight: 750;
+}
+
+.card-content p {
+    margin: 0;
+
+    color: #765565;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   BEAUTY TRENDS
+========================================================= */
+
+.trends-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.trend-card {
+    padding: 25px 20px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border:
+        1px solid #f5dfe7;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 7px 20px rgba(111, 54, 76, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.trend-card:hover {
+    transform: translateY(-7px);
+
+    background: #fff3f7;
+}
+
+.trend-card h4 {
+    margin: 0 0 10px;
+
+    color: #a83f68;
+
+    font-size: 17px;
+}
+
+.trend-card p {
+    margin: 0;
+
+    color: #765565;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   WHY CHOOSE
+========================================================= */
+
+.why-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.why-card {
+    padding: 28px 20px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border:
+        1px solid #f5dfe7;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 7px 22px rgba(111, 54, 76, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 30px rgba(111, 54, 76, 0.14);
+}
+
+.why-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fff0f5;
+
+    font-size: 25px;
+}
+
+.why-card h4 {
+    margin: 0 0 10px;
+
+    color: #a83f68;
+
+    font-size: 17px;
+}
+
+.why-card p {
+    margin: 0;
+
+    color: #765565;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-section {
+    max-width: 900px;
+
+    padding-bottom: 80px;
+}
+
+.contact-content {
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #fff8fb
+        );
+
+    border:
+        1px solid #f3dce5;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(111, 54, 76, 0.08);
+}
+
+.contact-content p {
+    margin: 12px 0;
+
+    color: #765565;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   SCROLL ANIMATION
+========================================================= */
+
+.scroll-animate {
+    opacity: 0;
+
+    transform:
+        translateY(60px)
+        scale(0.96);
+
+    filter: blur(3px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.8s ease;
+
+    will-change:
+        opacity,
+        transform;
+}
+
+
+/* =========================================================
+   ANIMATION ACTIVE
+========================================================= */
+
+.scroll-animate.show-animation {
+    opacity: 1;
+
+    transform:
+        translateY(0)
+        scale(1);
+
+    filter: blur(0);
+}
+
+
+/* =========================================================
+   FEATURED STAGGER
+========================================================= */
+
+.featured-card:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+.featured-card:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+.featured-card:nth-child(3) {
+    transition-delay: 0.25s;
+}
+
+.featured-card:nth-child(4) {
+    transition-delay: 0.35s;
+}
+
+
+/* =========================================================
+   TRENDS STAGGER
+========================================================= */
+
+.trend-card:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+.trend-card:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+.trend-card:nth-child(3) {
+    transition-delay: 0.25s;
+}
+
+.trend-card:nth-child(4) {
+    transition-delay: 0.35s;
+}
+
+
+/* =========================================================
+   WHY STAGGER
+========================================================= */
+
+.why-card:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+.why-card:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+.why-card:nth-child(3) {
+    transition-delay: 0.25s;
+}
+
+.why-card:nth-child(4) {
+    transition-delay: 0.35s;
+}
+
+
+/* =========================================================
+   HEADINGS ANIMATION
+========================================================= */
+
+.featured-section h2.scroll-animate,
+.trends-section h2.scroll-animate,
+.why-section h2.scroll-animate,
+.contact-section h2.scroll-animate {
+    transform:
+        translateY(45px)
+        scale(0.95);
+}
+
+.featured-section h2.show-animation,
+.trends-section h2.show-animation,
+.why-section h2.show-animation,
+.contact-section h2.show-animation {
+    transform:
+        translateY(0)
+        scale(1);
+}
+
+
+/* =========================================================
+   CONTACT TEXT ANIMATION
+========================================================= */
+
+.contact-content p.scroll-animate {
+    transform:
+        translateY(25px);
+
+    transition-delay: 0.1s;
+}
+
+.contact-content p.show-animation {
+    transform:
+        translateY(0);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .featured-grid,
+    .trends-grid,
+    .why-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .floating-product {
+        width: 85px;
+        height: 85px;
+    }
+
+    .hero-section {
+        min-height: 480px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .home-page {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0;
+
+        padding: 0;
+
+        overflow-x: hidden;
+    }
+
+
+    /* =====================================================
+       MOBILE HERO
+    ===================================================== */
+
+    .hero-section {
+        width: 100%;
+
+        min-height: 420px;
+
+        padding:
+            45px 18px
+            50px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-content {
+        width: 100%;
+
+        max-width: 340px;
+    }
+
+    .hero-content h1 {
+        margin-bottom: 15px;
+
+        font-size: 29px;
+
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        margin-bottom: 22px;
+
+        font-size: 13px;
+
+        line-height: 1.65;
+    }
+
+    .shop-btn {
+        min-width: 135px;
+
+        padding: 11px 20px;
+
+        font-size: 13px;
+    }
+
+
+    /* =====================================================
+       MOBILE FLOATING PRODUCTS
+    ===================================================== */
+
+    .floating-products {
+        width: 100%;
+
+        height: 100%;
+
+        overflow: hidden;
+    }
+
+    .floating-product {
+        width: 58px;
+        height: 58px;
+
+        padding: 4px;
+
+        border-radius: 15px;
+
+        opacity: 0.62;
+
+        box-shadow:
+            0 7px 18px rgba(111, 54, 76, 0.12);
+
+        animation-duration: 4s !important;
+    }
+
+    .floating-product.lipstick {
+        left: 2%;
+        top: 12%;
+    }
+
+    .floating-product.mascara {
+        right: 2%;
+        top: 11%;
+    }
+
+    .floating-product.blush {
+        left: 3%;
+        bottom: 10%;
+    }
+
+    .floating-product.foundation {
+        right: 3%;
+        bottom: 9%;
+    }
+
+
+    /* =====================================================
+       MOBILE SECTIONS
+    ===================================================== */
+
+    .featured-section,
+    .trends-section,
+    .why-section,
+    .contact-section {
+        width: 100%;
+
+        max-width: 100%;
+
+        padding:
+            45px 15px;
+    }
+
+
+    /* =====================================================
+       MOBILE HEADINGS
+    ===================================================== */
+
+    .featured-section h2,
+    .trends-section h2,
+    .why-section h2,
+    .contact-section h2 {
+        margin-bottom: 25px;
+
+        font-size: 25px;
+
+        line-height: 1.25;
+    }
+
+
+    /* =====================================================
+       MOBILE FEATURED
+    ===================================================== */
+
+    .featured-grid {
+        width: 100%;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .featured-card {
+        border-radius: 15px;
+    }
+
+    .featured-card img {
+        width: 100%;
+
+        height: 145px;
+    }
+
+    .card-content {
+        padding:
+            13px 10px;
+    }
+
+    .card-content h3 {
+        margin-bottom: 7px;
+
+        font-size: 14px;
+    }
+
+    .card-content p {
+        font-size: 11px;
+
+        line-height: 1.5;
+    }
+
+
+    /* =====================================================
+       MOBILE TRENDS
+    ===================================================== */
+
+    .trends-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .trend-card {
+        padding:
+            17px 11px;
+
+        border-radius: 14px;
+    }
+
+    .trend-card h4 {
+        font-size: 13px;
+    }
+
+    .trend-card p {
+        font-size: 10.5px;
+
+        line-height: 1.5;
+    }
+
+
+    /* =====================================================
+       MOBILE WHY
+    ===================================================== */
+
+    .why-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .why-card {
+        padding:
+            18px 11px;
+
+        border-radius: 15px;
+    }
+
+    .why-icon {
+        width: 43px;
+        height: 43px;
+
+        margin-bottom: 10px;
+
+        font-size: 20px;
+    }
+
+    .why-card h4 {
+        margin-bottom: 7px;
+
+        font-size: 13px;
+    }
+
+    .why-card p {
+        font-size: 10.5px;
+
+        line-height: 1.5;
+    }
+
+
+    /* =====================================================
+       MOBILE CONTACT
+    ===================================================== */
+
+    .contact-section {
+        padding:
+            35px 15px
+            55px;
+    }
+
+    .contact-content {
+        padding:
+            28px 15px;
+
+        border-radius: 20px;
+    }
+
+    .contact-content p {
+        margin: 9px 0;
+
+        font-size: 12px;
+    }
+
+
+    /* =====================================================
+       MOBILE SCROLL ANIMATION
+    ===================================================== */
+
+    .scroll-animate {
+        opacity: 0;
+
+        transform:
+            translateY(35px)
+            scale(0.97);
+
+        filter: blur(2px);
+
+        transition:
+            opacity 0.65s ease,
+            transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 0.65s ease;
+    }
+
+    .scroll-animate.show-animation {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+        filter: blur(0);
+    }
+
+
+    /* =====================================================
+       MOBILE STAGGER
+    ===================================================== */
+
+    .featured-card:nth-child(1),
+    .trend-card:nth-child(1),
+    .why-card:nth-child(1) {
+        transition-delay: 0.05s;
+    }
+
+    .featured-card:nth-child(2),
+    .trend-card:nth-child(2),
+    .why-card:nth-child(2) {
+        transition-delay: 0.15s;
+    }
+
+    .featured-card:nth-child(3),
+    .trend-card:nth-child(3),
+    .why-card:nth-child(3) {
+        transition-delay: 0.25s;
+    }
+
+    .featured-card:nth-child(4),
+    .trend-card:nth-child(4),
+    .why-card:nth-child(4) {
+        transition-delay: 0.35s;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .hero-section {
+        min-height: 400px;
+
+        padding:
+            40px 15px
+            45px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    .featured-card img {
+        height: 125px;
+    }
+
+    .card-content h3 {
+        font-size: 13px;
+    }
+
+    .card-content p {
+        font-size: 10px;
+    }
+
+    .floating-product {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+
+/* =========================================================
+   REDUCE MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .scroll-animate {
+        opacity: 1 !important;
+
+        transform: none !important;
+
+        filter: none !important;
+
+        transition: none !important;
+    }
+
+    .floating-product {
+        animation: none !important;
+    }
+}

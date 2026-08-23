@@ -1,0 +1,1688 @@
+/* =========================================================
+   GLOW BEAUTY - ADMIN USERS
+   PREMIUM PINK + WHITE RESPONSIVE THEME
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.admin-users-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 5%;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(233, 30, 99, 0.10),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(248, 187, 208, 0.14),
+      transparent 30%
+    ),
+    linear-gradient(
+      180deg,
+      #fff7fa 0%,
+      #ffffff 50%,
+      #fff8fb 100%
+    );
+  color: #3d2730;
+}
+
+/* =========================================================
+   COMMON WIDTH
+========================================================= */
+
+.admin-users-header,
+.admin-users-list-section {
+  width: 100%;
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-users-header {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 155px;
+  margin-bottom: 32px;
+  padding: 30px 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #f3d4df;
+  border-radius: 26px;
+
+  box-shadow:
+    0 14px 40px rgba(194, 24, 91, 0.09);
+}
+
+.admin-users-header::before {
+  content: "";
+
+  position: absolute;
+  width: 230px;
+  height: 230px;
+
+  right: -100px;
+  top: -130px;
+
+  border-radius: 50%;
+
+  background: rgba(233, 30, 99, 0.07);
+  pointer-events: none;
+}
+
+.admin-users-header::after {
+  content: "";
+
+  position: absolute;
+  width: 110px;
+  height: 110px;
+
+  left: -55px;
+  bottom: -65px;
+
+  border-radius: 50%;
+
+  background: rgba(248, 187, 208, 0.18);
+  pointer-events: none;
+}
+
+/* =========================================================
+   HEADER TITLE
+========================================================= */
+
+.admin-users-title {
+  position: relative;
+  z-index: 2;
+}
+
+.admin-users-mini {
+  display: inline-block;
+
+  margin-bottom: 8px;
+
+  color: #e91e63;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.admin-users-title h1 {
+  margin: 0;
+
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 900;
+
+  background: linear-gradient(
+    135deg,
+    #e91e63,
+    #c2185b,
+    #ad1457
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.admin-users-title p {
+  margin: 9px 0 0;
+
+  color: #80636d;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   TOTAL USERS
+========================================================= */
+
+.total-users-box {
+  position: relative;
+  z-index: 3;
+
+  min-width: 175px;
+
+  padding: 14px 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #fff0f5,
+    #fff9fb
+  );
+
+  border: 1px solid #f3c9d8;
+  border-radius: 17px;
+
+  box-shadow:
+    0 8px 24px rgba(194, 24, 91, 0.08);
+}
+
+.total-users-icon {
+  width: 46px;
+  height: 46px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: #ffffff;
+
+  font-size: 22px;
+
+  box-shadow:
+    0 5px 15px rgba(194, 24, 91, 0.08);
+}
+
+.total-users-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-users-info strong {
+  color: #c2185b;
+
+  font-size: 24px;
+  line-height: 1;
+
+  font-weight: 900;
+}
+
+.total-users-info small {
+  margin-top: 6px;
+
+  color: #8d6d77;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   USERS SECTION
+========================================================= */
+
+.admin-users-list-section {
+  width: 100%;
+}
+
+/* =========================================================
+   USERS HEADING
+========================================================= */
+
+.users-list-heading {
+  margin-bottom: 20px;
+  padding: 0 3px;
+}
+
+.users-list-heading span {
+  display: inline-block;
+
+  margin-bottom: 6px;
+
+  color: #e91e63;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.users-list-heading h2 {
+  margin: 0;
+
+  color: #3c2930;
+
+  font-size: 29px;
+  line-height: 1.2;
+
+  font-weight: 900;
+}
+
+.users-list-heading p {
+  margin: 7px 0 0;
+
+  color: #8b747c;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   SEARCH SECTION
+========================================================= */
+
+.admin-users-search-section {
+  width: 100%;
+  margin-bottom: 25px;
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid #f1d5df;
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 30px rgba(194, 24, 91, 0.07);
+}
+
+.admin-users-search-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 13px;
+
+  color: #4a3039;
+
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.admin-users-search-title span {
+  width: 31px;
+  height: 31px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #fff0f5;
+
+  color: #e91e63;
+
+  font-size: 15px;
+}
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.admin-users-search-box {
+  position: relative;
+  width: 100%;
+}
+
+.admin-users-search-box .search-icon {
+  position: absolute;
+
+  left: 15px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: #c2185b;
+
+  font-size: 16px;
+
+  pointer-events: none;
+}
+
+.admin-users-search-box input {
+  width: 100%;
+  height: 50px;
+
+  padding: 0 50px;
+
+  border: 1px solid #efd3dd;
+  border-radius: 13px;
+
+  outline: none;
+
+  background: #fffafd;
+
+  color: #422d34;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  transition: 0.25s ease;
+}
+
+.admin-users-search-box input::placeholder {
+  color: #a68d96;
+}
+
+.admin-users-search-box input:hover {
+  border-color: #e9a9bd;
+}
+
+.admin-users-search-box input:focus {
+  border-color: #e91e63;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 4px rgba(233, 30, 99, 0.08);
+}
+
+/* =========================================================
+   CLEAR SEARCH
+========================================================= */
+
+.admin-users-search-box .clear-search-btn {
+  position: absolute;
+
+  right: 12px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 29px;
+  height: 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff0f5;
+
+  color: #c2185b;
+
+  font-size: 17px;
+  font-weight: 900;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.admin-users-search-box .clear-search-btn:hover {
+  background: #e91e63;
+  color: #ffffff;
+}
+
+/* =========================================================
+   SEARCH INFO
+========================================================= */
+
+.admin-users-search-info {
+  margin-top: 10px;
+
+  color: #9a7d86;
+
+  font-size: 11px;
+}
+
+.admin-users-search-info strong {
+  color: #c2185b;
+}
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.admin-users-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  background: #ffffff;
+
+  border: 1px solid #f1d7e0;
+  border-radius: 22px;
+
+  box-shadow:
+    0 13px 38px rgba(75, 30, 45, 0.07);
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-users-table {
+  width: 100%;
+  min-width: 1000px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.admin-users-table thead {
+  background: linear-gradient(
+    180deg,
+    #fff1f6,
+    #fff8fa
+  );
+}
+
+.admin-users-table th {
+  padding: 17px 18px;
+
+  text-align: left;
+
+  color: #9c3c61;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+
+  white-space: nowrap;
+
+  border-bottom: 1px solid #f2d8e2;
+}
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.admin-users-table td {
+  padding: 16px 18px;
+
+  color: #5d454e;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+
+  border-bottom: 1px solid #f8e8ee;
+}
+
+.admin-users-table tbody tr {
+  transition: 0.2s ease;
+}
+
+.admin-users-table tbody tr:hover {
+  background: #fffafd;
+}
+
+.admin-users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================================================
+   USER
+========================================================= */
+
+.user-name-cell {
+  min-width: 210px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 43px;
+  height: 43px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #fce4ec,
+    #f8bbd0
+  );
+
+  color: #ad1457;
+
+  font-size: 15px;
+  font-weight: 900;
+
+  box-shadow:
+    0 5px 14px rgba(194, 24, 91, 0.10);
+}
+
+.user-name-info {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name-info strong {
+  color: #3f2931;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-name-info small {
+  margin-top: 3px;
+
+  color: #9a7d86;
+
+  font-size: 10px;
+}
+
+/* =========================================================
+   EMAIL
+========================================================= */
+
+.user-email {
+  display: block;
+
+  min-width: 190px;
+
+  color: #6d555e;
+
+  font-size: 12px;
+}
+
+/* =========================================================
+   PHONE
+========================================================= */
+
+.user-phone {
+  display: block;
+
+  min-width: 130px;
+
+  color: #806b73;
+
+  font-size: 12px;
+}
+
+/* =========================================================
+   ADDRESS
+========================================================= */
+
+.user-address {
+  display: block;
+
+  min-width: 160px;
+  max-width: 220px;
+
+  color: #806b73;
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   ROLE
+========================================================= */
+
+.user-role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  background: #fff0f5;
+  color: #c2185b;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  text-transform: uppercase;
+}
+
+.user-role-admin {
+  background: #fce4ec;
+  color: #ad1457;
+}
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.user-status-badge {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.status-dot {
+  font-size: 9px;
+}
+
+.user-status-active {
+  background: #edf9f1;
+  color: #2e7d32;
+}
+
+.user-status-inactive {
+  background: #fff1f1;
+  color: #c62828;
+}
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  flex-wrap: wrap;
+}
+
+.delete-user-btn,
+.block-user-btn,
+.discount-user-btn,
+.confirm-user-btn {
+  min-width: 70px;
+
+  padding: 8px 11px;
+
+  border-radius: 9px;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+/* DELETE */
+
+.delete-user-btn {
+  border: 1px solid #f2b8c9;
+
+  background: #fff6f8;
+
+  color: #c2185b;
+}
+
+.delete-user-btn:hover {
+  background: #e91e63;
+  border-color: #e91e63;
+
+  color: #ffffff;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 14px rgba(233, 30, 99, 0.18);
+}
+
+/* BLOCK */
+
+.block-user-btn {
+  border: 1px solid #ead0d8;
+
+  background: #fff8fa;
+
+  color: #8b3d56;
+}
+
+.block-user-btn:hover {
+  background: #ad1457;
+  border-color: #ad1457;
+
+  color: white;
+
+  transform: translateY(-1px);
+}
+
+/* DISCOUNT */
+
+.discount-user-btn {
+  border: 1px solid #e8b8ca;
+
+  background: #fff1f6;
+
+  color: #c2185b;
+}
+
+.discount-user-btn:hover {
+  background: #c2185b;
+  border-color: #c2185b;
+
+  color: white;
+
+  transform: translateY(-1px);
+}
+
+/* CONFIRM */
+
+.confirm-user-btn {
+  border: 1px solid #c9e4d0;
+
+  background: #f1fbf4;
+
+  color: #2e7d32;
+}
+
+.confirm-user-btn:hover {
+  background: #2e7d32;
+  border-color: #2e7d32;
+
+  color: white;
+
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.admin-users-error {
+  padding: 55px 25px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #f3cbd8;
+  border-radius: 22px;
+
+  box-shadow:
+    0 10px 30px rgba(194, 24, 91, 0.06);
+}
+
+.admin-users-error .error-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.admin-users-error h3 {
+  margin: 0 0 8px;
+
+  color: #4b3039;
+
+  font-size: 20px;
+}
+
+.admin-users-error p {
+  margin: 0 0 18px;
+
+  color: #8c747d;
+
+  font-size: 13px;
+}
+
+.admin-users-error button {
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #e91e63,
+    #c2185b
+  );
+
+  color: white;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 18px rgba(233, 30, 99, 0.20);
+}
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.admin-users-empty {
+  padding: 70px 25px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px dashed #edbfd0;
+  border-radius: 22px;
+}
+
+.admin-users-empty-icon {
+  width: 70px;
+  height: 70px;
+
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fff0f5;
+
+  font-size: 34px;
+}
+
+.admin-users-empty h3 {
+  margin: 0 0 8px;
+
+  color: #4b3039;
+
+  font-size: 20px;
+}
+
+.admin-users-empty p {
+  margin: 0;
+
+  color: #8c747d;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   NO SEARCH RESULTS
+========================================================= */
+
+.admin-users-no-results {
+  padding: 60px 20px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #f2d7e0;
+  border-radius: 20px;
+}
+
+.admin-users-no-results .no-result-icon {
+  font-size: 42px;
+
+  margin-bottom: 10px;
+}
+
+.admin-users-no-results h3 {
+  margin: 0 0 7px;
+
+  color: #4b3039;
+
+  font-size: 19px;
+}
+
+.admin-users-no-results p {
+  margin: 0;
+
+  color: #8c747d;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.admin-users-loading {
+  padding: 70px 20px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border-radius: 22px;
+}
+
+.admin-users-loading .loading-icon {
+  display: inline-block;
+
+  font-size: 38px;
+
+  animation: usersSpin 1.2s linear infinite;
+}
+
+.admin-users-loading p {
+  margin: 10px 0 0;
+
+  color: #8c747d;
+
+  font-size: 13px;
+}
+
+@keyframes usersSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.admin-users-table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.admin-users-table-wrapper::-webkit-scrollbar-track {
+  background: #fff4f8;
+
+  border-radius: 10px;
+}
+
+.admin-users-table-wrapper::-webkit-scrollbar-thumb {
+  background: #f2b8c9;
+
+  border-radius: 10px;
+}
+
+.admin-users-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #e91e63;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+  .admin-users-page {
+    padding: 32px 3%;
+  }
+
+  .admin-users-header {
+    padding: 28px;
+  }
+
+  .admin-users-title h1 {
+    font-size: 32px;
+  }
+
+  .admin-users-table {
+    min-width: 1000px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+  .admin-users-page {
+    padding: 25px 18px;
+  }
+
+  .admin-users-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    padding: 25px;
+
+    border-radius: 22px;
+  }
+
+  .admin-users-title h1 {
+    font-size: 30px;
+  }
+
+  .admin-users-title p {
+    max-width: 600px;
+  }
+
+  .total-users-box {
+    width: 100%;
+  }
+
+  .admin-users-search-section {
+    padding: 18px;
+  }
+
+  .users-list-heading h2 {
+    font-size: 25px;
+  }
+
+  .user-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .delete-user-btn,
+  .block-user-btn,
+  .discount-user-btn,
+  .confirm-user-btn {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .admin-users-page {
+    padding: 18px 12px;
+  }
+
+  .admin-users-header {
+    padding: 22px 18px;
+
+    margin-bottom: 22px;
+
+    border-radius: 19px;
+  }
+
+  .admin-users-title h1 {
+    font-size: 27px;
+  }
+
+  .admin-users-title p {
+    font-size: 12px;
+  }
+
+  .admin-users-mini {
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .total-users-box {
+    min-width: 0;
+
+    padding: 12px 14px;
+  }
+
+  .total-users-icon {
+    width: 40px;
+    height: 40px;
+
+    font-size: 19px;
+  }
+
+  .total-users-info strong {
+    font-size: 21px;
+  }
+
+  .users-list-heading {
+    margin-bottom: 16px;
+  }
+
+  .users-list-heading h2 {
+    font-size: 23px;
+  }
+
+  .users-list-heading p {
+    font-size: 12px;
+  }
+
+  .admin-users-search-section {
+    padding: 16px;
+
+    border-radius: 17px;
+  }
+
+  .admin-users-search-title {
+    font-size: 13px;
+  }
+
+  .admin-users-search-box input {
+    height: 46px;
+
+    font-size: 12px;
+  }
+
+  .admin-users-table-wrapper {
+    border-radius: 17px;
+  }
+
+  .admin-users-table {
+    min-width: 1000px;
+  }
+
+  .admin-users-table th {
+    padding: 14px;
+
+    font-size: 10px;
+  }
+
+  .admin-users-table td {
+    padding: 14px;
+
+    font-size: 12px;
+  }
+
+  .user-name-cell {
+    min-width: 190px;
+  }
+
+  .user-avatar {
+    width: 38px;
+    height: 38px;
+
+    font-size: 13px;
+  }
+
+  .user-name-info strong {
+    font-size: 12px;
+  }
+
+  .user-email,
+  .user-phone,
+  .user-address {
+    font-size: 11px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+  .admin-users-page {
+    padding: 14px 9px;
+  }
+
+  .admin-users-header {
+    padding: 19px 15px;
+  }
+
+  .admin-users-title h1 {
+    font-size: 24px;
+  }
+
+  .admin-users-title p {
+    font-size: 11px;
+  }
+
+  .total-users-box {
+    padding: 11px 12px;
+  }
+
+  .admin-users-search-section {
+    padding: 14px;
+  }
+
+  .admin-users-search-box input {
+    padding-left: 43px;
+    padding-right: 42px;
+  }
+
+  .users-list-heading h2 {
+    font-size: 21px;
+  }
+}
+/* =========================================================
+   DISCOUNT MODAL OVERLAY
+========================================================= */
+
+.discount-modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(55, 20, 35, 0.48);
+
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    z-index: 99999;
+
+    animation: discountOverlayIn 0.25s ease;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.discount-modal {
+    position: relative;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 35px 32px 30px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #fff8fb 100%
+        );
+
+    border: 1px solid #f1cbd8;
+
+    border-radius: 26px;
+
+    box-shadow:
+        0 30px 80px rgba(83, 20, 43, 0.25),
+        0 10px 30px rgba(194, 24, 91, 0.12);
+
+    text-align: center;
+
+    animation: discountModalIn 0.3s ease;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CLOSE
+========================================================= */
+
+.discount-modal-close {
+    position: absolute;
+
+    top: 14px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #fff0f5;
+
+    color: #c2185b;
+
+    font-size: 23px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.discount-modal-close:hover {
+    background: #e91e63;
+    color: #ffffff;
+
+    transform: rotate(90deg);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.discount-modal-icon {
+    width: 72px;
+    height: 72px;
+
+    margin: 0 auto 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fce4ec,
+            #f8bbd0
+        );
+
+    font-size: 34px;
+
+    box-shadow:
+        0 10px 25px rgba(194, 24, 91, 0.12);
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.discount-modal h2 {
+    margin: 0;
+
+    color: #4a2733;
+
+    font-size: 26px;
+    line-height: 1.2;
+
+    font-weight: 900;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.discount-modal p {
+    margin: 10px auto 24px;
+
+    max-width: 340px;
+
+    color: #8c6d77;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.discount-modal p strong {
+    color: #c2185b;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.discount-modal label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    text-align: left;
+
+    color: #573641;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   INPUT WRAPPER
+========================================================= */
+
+.discount-input-wrapper {
+    position: relative;
+
+    width: 100%;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.discount-input-wrapper input {
+    width: 100%;
+    height: 54px;
+
+    box-sizing: border-box;
+
+    padding: 0 58px 0 17px;
+
+    border: 1px solid #edc7d4;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    background: #fffafd;
+
+    color: #4b3039;
+
+    font-family: inherit;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    text-align: left;
+
+    transition: 0.25s ease;
+}
+
+.discount-input-wrapper input:hover {
+    border-color: #e7a9bd;
+}
+
+.discount-input-wrapper input:focus {
+    border-color: #e91e63;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(233, 30, 99, 0.08);
+}
+
+
+/* =========================================================
+   PERCENT SIGN
+========================================================= */
+
+.discount-input-wrapper span {
+    position: absolute;
+
+    top: 50%;
+    right: 17px;
+
+    transform: translateY(-50%);
+
+    color: #c2185b;
+
+    font-size: 17px;
+    font-weight: 900;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+========================================================= */
+
+.discount-modal-actions {
+    width: 100%;
+
+    display: flex;
+
+    gap: 12px;
+}
+
+
+/* =========================================================
+   CANCEL
+========================================================= */
+
+.discount-cancel-btn,
+.discount-save-btn {
+    flex: 1;
+
+    height: 48px;
+
+    border-radius: 12px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.discount-cancel-btn {
+    border: 1px solid #efd0db;
+
+    background: #ffffff;
+
+    color: #85636e;
+}
+
+.discount-cancel-btn:hover {
+    background: #fff0f5;
+
+    color: #c2185b;
+}
+
+
+/* =========================================================
+   APPLY DISCOUNT BUTTON
+========================================================= */
+
+.discount-save-btn {
+    border: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e91e63,
+            #c2185b
+        );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 8px 20px rgba(233, 30, 99, 0.20);
+}
+
+.discount-save-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(233, 30, 99, 0.28);
+}
+
+.discount-save-btn:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes discountOverlayIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes discountModalIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px)
+            scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .discount-modal-overlay {
+        padding: 15px;
+    }
+
+    .discount-modal {
+
+        max-width: 100%;
+
+        padding:
+            30px
+            20px
+            24px;
+
+        border-radius: 22px;
+    }
+
+    .discount-modal-icon {
+
+        width: 62px;
+        height: 62px;
+
+        font-size: 29px;
+    }
+
+    .discount-modal h2 {
+        font-size: 23px;
+    }
+
+    .discount-modal p {
+        font-size: 12px;
+    }
+
+    .discount-modal-actions {
+        flex-direction: column;
+    }
+
+    .discount-cancel-btn,
+    .discount-save-btn {
+        width: 100%;
+    }
+
+}

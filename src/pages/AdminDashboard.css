@@ -1,0 +1,546 @@
+/* =====================================================
+   GLOW BEAUTY - ADMIN DASHBOARD
+   ===================================================== */
+
+body {
+    background: #fff8fb;
+}
+
+
+/* =====================================================
+   MAIN DASHBOARD CONTAINER
+   ===================================================== */
+
+.container.mt-5.mb-5 {
+    position: relative;
+}
+
+
+/* =====================================================
+   ADMIN DASHBOARD TITLE
+   ===================================================== */
+
+.container.mt-5.mb-5 > .text-center.mb-5 {
+    position: relative;
+    padding: 30px 20px;
+    margin-bottom: 35px !important;
+
+    border-radius: 25px;
+
+    background:
+        radial-gradient(
+            circle at 10% 30%,
+            rgba(255, 174, 210, 0.30),
+            transparent 22%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(255, 196, 225, 0.35),
+            transparent 24%
+        ),
+        linear-gradient(
+            135deg,
+            #fff7fb,
+            #ffffff,
+            #fff1f7
+        );
+
+    border: 1px solid #f4d2e2;
+
+    box-shadow:
+        0 12px 35px rgba(217, 79, 138, 0.10);
+
+    overflow: hidden;
+}
+
+
+/* Decorative sparkle */
+
+.container.mt-5.mb-5 > .text-center.mb-5::before {
+    content: "✦";
+    position: absolute;
+
+    left: 9%;
+    top: 18px;
+
+    font-size: 28px;
+    color: #e91e63;
+
+    opacity: 0.35;
+
+    animation: adminSparkle 3s ease-in-out infinite;
+}
+
+
+/* Decorative flower */
+
+.container.mt-5.mb-5 > .text-center.mb-5::after {
+    content: "✿";
+    position: absolute;
+
+    right: 9%;
+    bottom: 14px;
+
+    font-size: 32px;
+    color: #d94f8a;
+
+    opacity: 0.30;
+
+    animation: adminFlower 4s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   TITLE
+   ===================================================== */
+
+.container.mt-5.mb-5 > .text-center.mb-5 h2 {
+    position: relative;
+    z-index: 2;
+
+    display: inline-block;
+
+    margin: 0;
+
+    color: #d94f8a !important;
+
+    font-size: 38px;
+    font-weight: 800;
+
+    letter-spacing: 0.3px;
+
+    text-shadow:
+        0 5px 15px rgba(217, 79, 138, 0.13);
+}
+
+
+/* Pink underline */
+
+.container.mt-5.mb-5 > .text-center.mb-5 h2::after {
+    content: "";
+
+    display: block;
+
+    width: 75px;
+    height: 4px;
+
+    margin: 10px auto 0;
+
+    border-radius: 20px;
+
+    background: linear-gradient(
+        90deg,
+        #f8a5c2,
+        #e91e63,
+        #f8a5c2
+    );
+}
+
+
+/* Subtitle */
+
+.container.mt-5.mb-5 > .text-center.mb-5 p {
+    position: relative;
+    z-index: 2;
+
+    margin-top: 12px !important;
+
+    color: #777 !important;
+
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   DASHBOARD CARDS
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center {
+    row-gap: 4px;
+}
+
+
+/* Card wrapper */
+
+.container.mt-5.mb-5 .row.justify-content-center > div {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+/* Actual cards */
+
+.container.mt-5.mb-5 .row.justify-content-center .card {
+    position: relative;
+
+    min-height: 180px;
+
+    border-radius: 21px !important;
+
+    background: #ffffff;
+
+    border: 1px solid #f4d6e4 !important;
+
+    box-shadow:
+        0 9px 25px rgba(217, 79, 138, 0.09) !important;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* Top pink line */
+
+.container.mt-5.mb-5 .row.justify-content-center .card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #f8a5c2,
+        #e91e63,
+        #f8a5c2
+    );
+}
+
+
+/* Hover */
+
+.container.mt-5.mb-5 .row.justify-content-center .card:hover {
+    transform: translateY(-7px);
+
+    border-color: #f1b9d2 !important;
+
+    box-shadow:
+        0 18px 35px rgba(217, 79, 138, 0.16) !important;
+}
+
+
+/* =====================================================
+   CARD BODY
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center .card-body {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 180px;
+
+    padding: 25px 15px !important;
+}
+
+
+/* =====================================================
+   CARD ICON
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center .card-body > div:first-child {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 8px;
+
+    border-radius: 18px;
+
+    background: #fff0f6;
+
+    border: 1px solid #f7cddd;
+
+    font-size: 34px !important;
+
+    box-shadow:
+        0 6px 16px rgba(217, 79, 138, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+
+/* Icon hover */
+
+.container.mt-5.mb-5 .row.justify-content-center .card:hover
+.card-body > div:first-child {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+
+/* =====================================================
+   NUMBER / SALES VALUE
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center .card h3 {
+    min-height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 7px 0 3px !important;
+
+    color: #d94f8a !important;
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+
+/* =====================================================
+   CARD LABEL
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center .card p {
+    color: #555;
+
+    font-size: 14px;
+
+    line-height: 1.3;
+}
+
+
+/* =====================================================
+   ZERO / NUMBER VISIBILITY
+   ===================================================== */
+
+.container.mt-5.mb-5 .row.justify-content-center .card h3 {
+    color: #d94f8a !important;
+
+    opacity: 1 !important;
+
+    visibility: visible !important;
+}
+
+
+/* =====================================================
+   REFRESH BUTTON
+   ===================================================== */
+
+.container.mt-5.mb-5 > .text-center.mt-3 .btn {
+    min-width: 210px;
+
+    padding: 11px 22px;
+
+    border-radius: 25px;
+
+    border: 1.5px solid #e91e63;
+
+    color: #d94f8a;
+
+    background: #ffffff;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 6px 18px rgba(217, 79, 138, 0.08);
+
+    transition: all 0.25s ease;
+}
+
+
+.container.mt-5.mb-5 > .text-center.mt-3 .btn:hover {
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #e91e63,
+        #d94f8a
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 22px rgba(217, 79, 138, 0.20);
+}
+
+
+.container.mt-5.mb-5 > .text-center.mt-3 .btn:disabled {
+    opacity: 0.65;
+
+    transform: none;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+   ===================================================== */
+
+@keyframes adminSparkle {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+
+        opacity: 0.30;
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(12deg);
+
+        opacity: 0.65;
+    }
+}
+
+
+@keyframes adminFlower {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(7px) rotate(-10deg);
+    }
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .container.mt-5.mb-5 {
+        margin-top: 25px !important;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 {
+        padding: 25px 15px;
+
+        border-radius: 21px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 h2 {
+        font-size: 31px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 p {
+        font-size: 14px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card {
+        min-height: 165px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card-body {
+        min-height: 165px;
+
+        padding: 20px 10px !important;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 480px) {
+
+    .container.mt-5.mb-5 {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 {
+        padding: 23px 10px;
+
+        margin-bottom: 25px !important;
+
+        border-radius: 19px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 h2 {
+        font-size: 26px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5 p {
+        font-size: 12px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5::before {
+        left: 5%;
+        font-size: 20px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mb-5::after {
+        right: 5%;
+        font-size: 24px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center {
+        margin-left: -5px;
+        margin-right: -5px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center > div {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card {
+        min-height: 150px;
+
+        border-radius: 17px !important;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card-body {
+        min-height: 150px;
+
+        padding: 17px 6px !important;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center
+    .card-body > div:first-child {
+        width: 50px;
+        height: 50px;
+
+        border-radius: 14px;
+
+        font-size: 27px !important;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card h3 {
+        font-size: 21px;
+    }
+
+    .container.mt-5.mb-5 .row.justify-content-center .card p {
+        font-size: 12px;
+    }
+
+    .container.mt-5.mb-5 > .text-center.mt-3 .btn {
+        width: 100%;
+
+        max-width: 280px;
+    }
+}

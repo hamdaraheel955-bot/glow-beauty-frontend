@@ -1,0 +1,1532 @@
+/* =========================================================
+   BEAUTY ASSISTANT
+   COMPLETE RESPONSIVE CSS
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.beauty-assistant-page {
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(255, 190, 211, 0.22),
+      transparent 35%
+    ),
+    #fff8fb;
+  color: #421b2b;
+  overflow-x: hidden;
+  font-family:
+    Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.assistant-hero {
+  position: relative;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #8c1747 0%,
+      #b72d62 48%,
+      #df7298 100%
+    );
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.glow-one {
+  width: 340px;
+  height: 340px;
+  right: -120px;
+  top: -150px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.glow-two {
+  width: 240px;
+  height: 240px;
+  left: -100px;
+  bottom: -130px;
+  background: rgba(255, 215, 230, 0.11);
+}
+
+.hero-inner {
+  width: min(920px, 92%);
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  padding: 52px 0;
+}
+
+.ai-badge,
+.result-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 15px;
+  border-radius: 100px;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.ai-badge {
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.hero-inner h1 {
+  margin: 18px 0 10px;
+  color: white;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.08;
+  font-weight: 500;
+}
+
+.hero-inner h1 span {
+  color: #ffd7e4;
+  font-style: italic;
+}
+
+.hero-inner p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.beauty-main {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 45px 0 70px;
+}
+
+/* =========================================================
+   WONDER TITLE
+========================================================= */
+
+.wonder-title {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.wonder-title > span {
+  color: #b22a5c;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.wonder-title h2 {
+  margin: 7px 0 3px;
+
+  color: #571c35;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: 500;
+}
+
+.wonder-title p {
+  margin: 0;
+  color: #977383;
+  font-size: 13px;
+}
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress-wrap {
+  width: min(400px, 90%);
+  margin: 18px auto 0;
+}
+
+.progress-track {
+  height: 6px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f0dce5;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background:
+    linear-gradient(
+      90deg,
+      #b3295d,
+      #e17b9c
+    );
+  transition: width 0.4s ease;
+}
+
+.progress-wrap > span {
+  display: block;
+  margin-top: 7px;
+  color: #a1798b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   WONDER FIVE
+========================================================= */
+
+.wonder-five {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* =========================================================
+   QUIZ STEP
+========================================================= */
+
+.quiz-step {
+  background: white;
+  border: 1px solid #f0dce5;
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow:
+    0 5px 18px rgba(102, 34, 62, 0.045);
+
+  transition:
+    box-shadow 0.25s ease,
+    border 0.25s ease,
+    transform 0.25s ease;
+}
+
+.quiz-step.open {
+  border-color: #d96b91;
+
+  box-shadow:
+    0 12px 32px rgba(135, 39, 76, 0.11);
+}
+
+.quiz-step.completed:not(.open) {
+  border-color: #ead0db;
+}
+
+/* =========================================================
+   QUIZ HEADER
+========================================================= */
+
+.quiz-header {
+  width: 100%;
+  min-height: 82px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 12px 18px;
+
+  border: 0;
+  background: transparent;
+
+  text-align: left;
+  cursor: pointer;
+
+  color: #4d1d32;
+}
+
+.step-bubble {
+  width: 37px;
+  height: 37px;
+  flex: 0 0 37px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f9e8ef;
+  color: #a32355;
+
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.quiz-step.open .step-bubble {
+  background: #b5285d;
+  color: white;
+}
+
+.quiz-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: #fff1f6;
+
+  font-size: 21px;
+}
+
+.quiz-heading {
+  min-width: 0;
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quiz-heading strong {
+  font-size: 15px;
+  color: #4b1a30;
+}
+
+.quiz-heading small {
+  color: #a18492;
+  font-size: 11px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.quiz-step.completed
+  .quiz-heading small {
+  color: #a42658;
+  font-weight: 700;
+}
+
+.quiz-status {
+  flex: 0 0 auto;
+}
+
+.selected-tick {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #b72d62;
+  color: white;
+
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.arrow {
+  color: #a85b79;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   QUIZ BODY
+========================================================= */
+
+.quiz-body {
+  padding: 0 18px 20px 18px;
+  border-top: 1px solid #f5e5eb;
+
+  animation:
+    openQuiz 0.25s ease;
+}
+
+@keyframes openQuiz {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   CHOICE CARDS
+========================================================= */
+
+.step-options {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 15px;
+}
+
+.choice-card {
+  min-height: 75px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  position: relative;
+
+  padding: 12px;
+
+  border: 1px solid #ead6df;
+  border-radius: 14px;
+
+  background: #fffafb;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition:
+    transform 0.2s ease,
+    border 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.choice-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #d36b91;
+
+  box-shadow:
+    0 7px 18px rgba(139, 42, 80, 0.09);
+}
+
+.choice-card.selected {
+  border-color: #b62b5f;
+  background: #fff0f5;
+
+  box-shadow:
+    0 7px 20px rgba(154, 42, 83, 0.11);
+}
+
+.choice-icon {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: white;
+
+  font-size: 20px;
+}
+
+.choice-text {
+  min-width: 0;
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.choice-text strong {
+  color: #531d36;
+  font-size: 13px;
+}
+
+.choice-text small {
+  color: #a28794;
+  font-size: 10px;
+}
+
+.choice-check {
+  color: #a42a57;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+/* =========================================================
+   COLOR SEARCH
+========================================================= */
+
+.color-picker-content {
+  padding-top: 15px;
+}
+
+.color-search {
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 15px;
+
+  border: 1.5px solid #e7cbd7;
+  border-radius: 13px;
+
+  background: #fff;
+
+  transition:
+    border 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.color-search:focus-within {
+  border-color: #c84d78;
+
+  box-shadow:
+    0 0 0 4px rgba(200, 77, 120, 0.08);
+}
+
+.color-search > span {
+  color: #a82d5b;
+  font-size: 21px;
+}
+
+.color-search input {
+  min-width: 0;
+  flex: 1;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: #532039;
+  font-size: 13px;
+}
+
+.color-search input::placeholder {
+  color: #b99ca9;
+}
+
+.color-search button {
+  border: 0;
+  background: transparent;
+
+  color: #9b536e;
+
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.search-hint {
+  margin: 9px 0 0;
+
+  color: #a78996;
+
+  font-size: 11px;
+}
+
+.search-hint b {
+  color: #a32656;
+}
+
+/* =========================================================
+   COLOR RESULTS
+========================================================= */
+
+.color-results {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 8px;
+
+  margin-top: 13px;
+}
+
+.color-result {
+  min-height: 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 10px;
+
+  border: 1px solid #eedce4;
+  border-radius: 12px;
+
+  background: #fff;
+
+  color: #5a2a40;
+
+  cursor: pointer;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  transition: 0.2s ease;
+}
+
+.color-result:hover,
+.color-result.selected {
+  border-color: #bd3d6b;
+  background: #fff1f6;
+  transform: translateY(-1px);
+}
+
+.color-dot {
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+
+  box-shadow:
+    0 0 0 1px #e0cbd5;
+}
+
+.color-result span:nth-child(2) {
+  min-width: 0;
+  overflow: hidden;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.color-result b {
+  margin-left: auto;
+  color: #ae2858;
+}
+
+/* =========================================================
+   EMPTY SEARCH
+========================================================= */
+
+.empty-search {
+  min-height: 100px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+
+  color: #a78494;
+}
+
+.empty-search strong {
+  color: #6c304b;
+  font-size: 13px;
+}
+
+.empty-search span {
+  font-size: 10px;
+}
+
+/* =========================================================
+   SKIN TONE
+========================================================= */
+
+.tone-options {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 10px;
+
+  padding-top: 15px;
+}
+
+.tone-card {
+  min-height: 74px;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px;
+
+  border: 1px solid #ead7df;
+  border-radius: 14px;
+
+  background: #fffafb;
+
+  cursor: pointer;
+
+  color: #542139;
+
+  transition: 0.2s ease;
+}
+
+.tone-card:hover,
+.tone-card.selected {
+  border-color: #b92e60;
+  background: #fff0f5;
+  transform: translateY(-2px);
+}
+
+.tone-swatch {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+
+  border-radius: 50%;
+
+  border: 3px solid white;
+
+  box-shadow:
+    0 0 0 1px #d8c3cd;
+}
+
+.tone-card strong {
+  font-size: 11px;
+}
+
+.tone-card > span:last-child {
+  margin-left: auto;
+  color: #b02658;
+  font-weight: 900;
+}
+
+/* =========================================================
+   AI BUTTON
+========================================================= */
+
+.ai-action {
+  margin: 25px auto 0;
+  text-align: center;
+}
+
+.get-ai-btn {
+  width: min(560px, 100%);
+  min-height: 59px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+
+  padding: 0 22px;
+
+  border: 0;
+  border-radius: 17px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #94184a,
+      #d04f7c
+    );
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 14px 28px rgba(141, 31, 76, 0.22);
+
+  transition: 0.25s ease;
+}
+
+.get-ai-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 18px 34px rgba(141, 31, 76, 0.29);
+}
+
+.get-ai-btn > span:first-child {
+  font-size: 20px;
+}
+
+.get-ai-btn > span:last-child {
+  font-size: 20px;
+}
+
+.ai-action p {
+  margin: 8px 0 0;
+
+  color: #a18492;
+
+  font-size: 10px;
+}
+
+/* =========================================================
+   AI RESULTS
+========================================================= */
+
+.ai-results {
+  margin-top: 42px;
+
+  padding: 28px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fff0f5,
+      #fff9fb
+    );
+
+  border: 1px solid #f0d4df;
+
+  box-shadow:
+    0 18px 45px rgba(103, 28, 58, 0.09);
+}
+
+.result-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.result-badge {
+  color: #a02153;
+  background: #ffe3ed;
+}
+
+.result-header h2 {
+  margin: 10px 0 6px;
+
+  color: #571c35;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 500;
+}
+
+.result-header h2 span {
+  color: #bc2e63;
+}
+
+.result-header p {
+  max-width: 650px;
+  margin: 0 auto;
+
+  color: #967686;
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.result-header b {
+  color: #a32455;
+}
+
+/* =========================================================
+   PRODUCTS GRID
+========================================================= */
+
+.beauty-products {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.beauty-product-card {
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #ecd9e2;
+  border-radius: 18px;
+
+  background: white;
+
+  box-shadow:
+    0 7px 20px rgba(98, 27, 55, 0.055);
+
+  transition: 0.25s ease;
+}
+
+.beauty-product-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 14px 28px rgba(98, 27, 55, 0.11);
+}
+
+/* =========================================================
+   PRODUCT TOP
+========================================================= */
+
+.product-top {
+  min-height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 12px;
+
+  border-bottom: 1px solid #f5e6ec;
+}
+
+.product-type {
+  color: #8e3158;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.7px;
+}
+
+.recommended-tag {
+  padding: 4px 7px;
+
+  border-radius: 50px;
+
+  color: #a32254;
+  background: #ffedf4;
+
+  font-size: 8px;
+  font-weight: 900;
+}
+
+/* =========================================================
+   PRODUCT IMAGE
+========================================================= */
+
+.product-image-box {
+  width: 100%;
+  height: 190px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px;
+
+  background:
+    radial-gradient(
+      circle,
+      #fff,
+      #fff5f8
+    );
+}
+
+.product-image-box img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+.no-product-image {
+  font-size: 55px;
+  opacity: 0.35;
+}
+
+/* =========================================================
+   PRODUCT INFO
+========================================================= */
+
+.product-info {
+  padding: 15px;
+}
+
+.product-label {
+  color: #b05477;
+
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+}
+
+.product-info h3 {
+  margin: 5px 0 9px;
+
+  color: #4d1b31;
+
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.shade-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #7f5d6d;
+
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.shade-dot {
+  width: 19px;
+  height: 19px;
+
+  border-radius: 50%;
+
+  border: 2px solid white;
+
+  box-shadow:
+    0 0 0 1px #dac6d0;
+}
+
+.product-description {
+  min-height: 34px;
+
+  margin: 9px 0;
+
+  color: #9b818e;
+
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.price {
+  margin-bottom: 10px;
+
+  color: #9f2052;
+
+  font-size: 15px;
+  font-weight: 900;
+}
+
+/* =========================================================
+   PRODUCT CART BUTTON
+========================================================= */
+
+.product-cart-btn {
+  width: 100%;
+  min-height: 41px;
+
+  border: 0;
+  border-radius: 11px;
+
+  background: #a92558;
+  color: white;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.product-cart-btn:hover {
+  background: #8e1748;
+  transform: translateY(-1px);
+}
+
+.product-cart-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================================================
+   ADD ALL BOX
+========================================================= */
+
+.add-all-box {
+  margin-top: 18px;
+
+  padding: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 18px;
+
+  border-radius: 17px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #9c2051,
+      #c94976
+    );
+
+  color: white;
+}
+
+.add-all-box h3 {
+  margin: 0 0 4px;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.add-all-box p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.78);
+
+  font-size: 10px;
+}
+
+.add-all-btn {
+  min-height: 45px;
+
+  padding: 0 20px;
+
+  flex: 0 0 auto;
+
+  border: 0;
+  border-radius: 11px;
+
+  background: white;
+  color: #99204f;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.add-all-btn:hover {
+  transform: translateY(-2px);
+}
+
+.add-all-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   MESSAGE
+========================================================= */
+
+.cart-message {
+  margin-top: 14px;
+
+  padding: 12px 15px;
+
+  border-radius: 11px;
+
+  background: #fff0f5;
+
+  color: #a02254;
+
+  text-align: center;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* =========================================================
+   AGAIN BUTTON
+========================================================= */
+
+.again-btn {
+  display: block;
+
+  margin: 20px auto 0;
+
+  padding: 10px 18px;
+
+  border: 1px solid #dfb9c8;
+  border-radius: 50px;
+
+  background: white;
+
+  color: #9b3a60;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.again-btn:hover {
+  border-color: #b72d62;
+  background: #fff2f6;
+}
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.products-loading {
+  min-height: 150px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  color: #9d7182;
+
+  font-size: 12px;
+}
+
+.products-loading span {
+  font-size: 30px;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.15);
+    opacity: 0.65;
+  }
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+  .beauty-main {
+    width: min(
+      94%,
+      680px
+    );
+    padding-top: 34px;
+  }
+
+  .step-options {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .color-results {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .tone-options {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .beauty-products {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .assistant-hero {
+    min-height: 285px;
+  }
+
+  .hero-inner {
+    padding: 40px 8px;
+  }
+
+  .hero-inner h1 {
+    font-size: 34px;
+  }
+
+  .hero-inner p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .beauty-main {
+    width: calc(100% - 20px);
+    padding: 30px 0 45px;
+  }
+
+  .wonder-title {
+    margin-bottom: 20px;
+  }
+
+  .wonder-title h2 {
+    font-size: 30px;
+  }
+
+  .quiz-header {
+    min-height: 70px;
+    padding: 9px 11px;
+    gap: 8px;
+  }
+
+  .step-bubble {
+    width: 31px;
+    height: 31px;
+    flex-basis: 31px;
+    font-size: 10px;
+  }
+
+  .quiz-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 18px;
+  }
+
+  .quiz-heading strong {
+    font-size: 12px;
+  }
+
+  .quiz-heading small {
+    font-size: 9px;
+  }
+
+  .quiz-body {
+    padding:
+      0 11px 14px;
+  }
+
+  .step-options {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    padding-top: 11px;
+  }
+
+  .choice-card {
+    min-height: 62px;
+    padding: 9px;
+  }
+
+  .choice-icon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    font-size: 17px;
+  }
+
+  .choice-text strong {
+    font-size: 11px;
+  }
+
+  .choice-text small {
+    font-size: 9px;
+  }
+
+  .color-results {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .color-result {
+    min-height: 45px;
+    padding: 7px;
+    font-size: 9px;
+  }
+
+  .color-dot {
+    width: 22px;
+    height: 22px;
+    flex-basis: 22px;
+  }
+
+  .tone-options {
+    grid-template-columns:
+      1fr;
+    gap: 7px;
+  }
+
+  .tone-card {
+    min-height: 55px;
+  }
+
+  .tone-swatch {
+    width: 31px;
+    height: 31px;
+    flex-basis: 31px;
+  }
+
+  .get-ai-btn {
+    min-height: 54px;
+    padding: 0 15px;
+    font-size: 11px;
+    gap: 9px;
+  }
+
+  .get-ai-btn > span:first-child,
+  .get-ai-btn > span:last-child {
+    font-size: 17px;
+  }
+
+  .ai-results {
+    margin-top: 30px;
+    padding: 16px 11px;
+    border-radius: 18px;
+  }
+
+  .result-header {
+    margin-bottom: 17px;
+  }
+
+  .result-header h2 {
+    font-size: 27px;
+  }
+
+  .result-header p {
+    font-size: 10px;
+  }
+
+  .beauty-products {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .beauty-product-card {
+    display: grid;
+    grid-template-columns: 125px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .product-top {
+    grid-column: 1 / -1;
+    min-height: 37px;
+    padding: 7px 9px;
+  }
+
+  .product-image-box {
+    height: 170px;
+    padding: 9px;
+  }
+
+  .product-info {
+    padding: 11px;
+  }
+
+  .product-info h3 {
+    font-size: 12px;
+  }
+
+  .product-description {
+    min-height: auto;
+    font-size: 8px;
+    margin: 7px 0;
+  }
+
+  .price {
+    font-size: 13px;
+    margin-bottom: 7px;
+  }
+
+  .product-cart-btn {
+    min-height: 37px;
+    font-size: 10px;
+  }
+
+  .add-all-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .add-all-box h3 {
+    font-size: 17px;
+  }
+
+  .add-all-btn {
+    width: 100%;
+    min-height: 43px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+  .hero-inner h1 {
+    font-size: 29px;
+  }
+
+  .assistant-hero {
+    min-height: 265px;
+  }
+
+  .beauty-main {
+    width: calc(100% - 14px);
+  }
+
+  .quiz-header {
+    padding: 8px;
+  }
+
+  .quiz-icon {
+    display: none;
+  }
+
+  .color-results {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .beauty-product-card {
+    grid-template-columns:
+      105px minmax(0, 1fr);
+  }
+
+  .product-image-box {
+    height: 160px;
+  }
+}
